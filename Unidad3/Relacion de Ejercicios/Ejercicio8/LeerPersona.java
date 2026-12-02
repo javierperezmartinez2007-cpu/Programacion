@@ -18,7 +18,7 @@ public class LeerPersona {
      
 // C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio8\\personas.csv"
         Persona5 persona1 = new Persona5();
-File fichero = new File(" C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio8\\personas.csv");
+File fichero = new File("C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio8\\personas.csv");
 
 try (Scanner lector = new Scanner(fichero)) {
     while (lector.hasNextLine()) {

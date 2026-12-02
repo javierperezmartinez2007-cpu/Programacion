@@ -51,14 +51,25 @@ public class Unidad4 {
 //  System.out.println(comidas[1][2]);
 //  System.out.println(b[2]);
 
-   int [] Practica = {4,5,1,8,5};
-        int [] Copia = {0,0,0,0,0};
-        for(int i=0;i<Practica.length;i++){
-            Copia[i]=Practica[i];
-        }
+//    int [] Practica = {4,5,1,8,5};
+//         int [] Copia = {0,0,0,0,0};
+//         for(int i=0;i<Practica.length;i++){
+//             Copia[i]=Practica[i];
+//         }
 
-        System.out.println(EncontrarNumero(Practica, 8));
-        System.out.println(EncontrarNumero(Practica, 5));
+//         System.out.println(EncontrarNumero(Practica, 8));
+//         System.out.println(EncontrarNumero(Practica, 5));
+
+        int [][] matriz = {{2,4,1,2,2},
+                            {1,1,3,4,1},
+                            {5,3,1,1,1},
+                            {3,1,2,4,1}};
+            for (int i = 0; i < matriz.length; i++) {
+                for (int j = 0; j < matriz[i].length; j++){
+                    System.out.print(matriz[i][j] + " ");
+                }
+                    System.out.println();
+}  
  }
  
 
@@ -112,5 +123,5 @@ public static int EncontrarNumero2 (int [] Vector, int Practica){
        
     }
 
-    
+  
 }

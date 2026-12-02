@@ -15,9 +15,8 @@ public class Ejercicio3 {
             contador++;
             if (numero % 3 == 0 && numero % 5 == 0) {
               SumaImpares++;  
-            } else {
-                contador++;
-            }
+            } 
+
          Media = Enteros / minimoNegativo;
           System.out.println("Dime otro numero (0 para salir):");
     numero = sc.nextInt();

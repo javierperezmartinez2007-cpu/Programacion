@@ -21,17 +21,17 @@ public class FusionarFichero {
            System.out.println("Escribe el la ruta del directorio destino");
            String rutaDestino = scanner.nextLine();
 
-           File fichero1 = new File("\"C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\src\\Fichero1.txt\"");
-           File fichero2 = new File("\"C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\src\\Fichero2.txt\"");
+           File fichero1 = new File("C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\src\\Fichero1.txt");
+           File fichero2 = new File("C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\src\\Fichero2.txt");
 
            String nombre1 = fichero1.getName();
            String nombre2 = fichero2.getName();
 
-           File FicheroSalida = new File("\"C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\GuardarFichero\"", "Guardado.txt");
+           File FicheroSalida = new File("C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\GuardarFichero\\GuardarFichero.txt");
 
-           BufferedReader leer1 = new BufferedReader(new FileReader("\"C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\src\\Fichero1.txt\""));
-           BufferedReader leer2 = new BufferedReader(new FileReader("\"C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\src\\Fichero2.txt\""));
-           BufferedWriter Escritor = new BufferedWriter(new FileWriter("\"C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\GuardarFichero\\Guardado.txt\""));
+           BufferedReader leer1 = new BufferedReader(new FileReader("C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\src\\Fichero1.txt"));
+           BufferedReader leer2 = new BufferedReader(new FileReader("C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\src\\Fichero2.txt"));
+           BufferedWriter Escritor = new BufferedWriter(new FileWriter("C:\\Users\\javie\\OneDrive\\Desktop\\Programaci-n\\Unidad3\\Relacion de Ejercicios\\Ejercicio 4\\GuardarFichero\\GuardarFichero.txt"));
            
            String linea;
 
